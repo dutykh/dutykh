@@ -44,6 +44,7 @@ to cite it, and the button "Cite this repository" on its page gives the referenc
 | [dirtybh](https://github.com/dutykh/dirtybh), [noncommschwarzschild](https://github.com/dutykh/noncommschwarzschild), [noncommutative-schwarzschild-qnms](https://github.com/dutykh/noncommutative-schwarzschild-qnms) | black holes inspired by noncommutative geometry |
 | [morristhorne](https://github.com/dutykh/morristhorne), [EllisBronnikov](https://github.com/dutykh/EllisBronnikov), [ncwh](https://github.com/dutykh/ncwh), [wormhole-qnm-chebyshev-2d](https://github.com/dutykh/wormhole-qnm-chebyshev-2d) | traversable wormholes, static and spinning |
 | [schwarzschild-nia-spectra](https://github.com/dutykh/schwarzschild-nia-spectra) | spectral ladders of Schwarzschild on the negative imaginary axis |
+| [confluent-heun-schwarzschild-qnms](https://github.com/dutykh/confluent-heun-schwarzschild-qnms) | nine scalar quasinormal frequencies of Schwarzschild, each isolated by a confluent Heun connection formula in interval arithmetic |
 | [qm-qnms](https://github.com/dutykh/qm-qnms) | a Chebyshev spectral method for Schrödinger eigenvalue problems |
 | [qnm-analyser](https://github.com/dutykh/qnm-analyser) | an interactive tool that sorts computed quasinormal modes |
 
@@ -80,16 +81,22 @@ to cite it, and the button "Cite this repository" on its page gives the referenc
 |---|---|
 | [tg-ping](https://github.com/dutykh/tg-ping) | Telegram messages from terminals, coding agents and long computations |
 | [gh-batch](https://github.com/dutykh/gh-batch) | pulls, commits and pushes every repository of a folder at once |
+| [cl](https://github.com/dutykh/cl) | puts the output of a command on the clipboard, ready to paste |
 | [vpsmonitor](https://github.com/dutykh/vpsmonitor), [vpsusagecheck](https://github.com/dutykh/vpsusagecheck) | watching a Linux server and its websites |
-| [deskcheck](https://github.com/dutykh/deskcheck) | the health of a Linux desktop or laptop: its disks and the day they fill, its cloud drives, its drives and the space that can be freed |
+| [deskcheck](https://github.com/dutykh/deskcheck) | the health of a Linux desktop or laptop: its disks and the day they fill, its cloud drives, its drives and firmware, and the space that can be freed |
 | [Matlab2Text](https://github.com/dutykh/Matlab2Text), [web2txt](https://github.com/dutykh/web2txt), [latex2json](https://github.com/dutykh/latex2json), [WhatsApp2Minutes](https://github.com/dutykh/WhatsApp2Minutes) | small text utilities |
 | [my-cli-config](https://github.com/dutykh/my-cli-config) | a status line and a prompt for the terminal |
+| [ku-math-seminars](https://github.com/dutykh/ku-math-seminars) | a website with the weekly programme of the mathematics seminars of Khalifa University |
 
 ## Elsewhere
 
 My website, with the full list of publications and the CV:
 
 https://www.denys-dutykh.com/
+
+The PDF files of the CV are kept in [cv](https://github.com/dutykh/cv), my links in
+[linktree](https://github.com/dutykh/linktree), and the blog of 2014 to 2017 in
+[old-dutykh.github.io](https://github.com/dutykh/old-dutykh.github.io).
 
 ORCID [0000-0001-5247-2788](https://orcid.org/0000-0001-5247-2788),
 [Google Scholar](https://scholar.google.com/citations?user=cvOVca4AAAAJ),
