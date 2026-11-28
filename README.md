@@ -81,6 +81,7 @@ to cite it, and the button "Cite this repository" on its page gives the referenc
 | [tg-ping](https://github.com/dutykh/tg-ping) | Telegram messages from terminals, coding agents and long computations |
 | [gh-batch](https://github.com/dutykh/gh-batch) | pulls, commits and pushes every repository of a folder at once |
 | [vpsmonitor](https://github.com/dutykh/vpsmonitor), [vpsusagecheck](https://github.com/dutykh/vpsusagecheck) | watching a Linux server and its websites |
+| [deskcheck](https://github.com/dutykh/deskcheck) | the health of a Linux desktop or laptop: its disks and the day they fill, its cloud drives, its drives and the space that can be freed |
 | [Matlab2Text](https://github.com/dutykh/Matlab2Text), [web2txt](https://github.com/dutykh/web2txt), [latex2json](https://github.com/dutykh/latex2json), [WhatsApp2Minutes](https://github.com/dutykh/WhatsApp2Minutes) | small text utilities |
 | [my-cli-config](https://github.com/dutykh/my-cli-config) | a status line and a prompt for the terminal |
 
