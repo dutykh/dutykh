@@ -96,7 +96,10 @@ https://www.denys-dutykh.com/
 
 The PDF files of the CV are kept in [cv](https://github.com/dutykh/cv), my links in
 [linktree](https://github.com/dutykh/linktree), and the blog of 2014 to 2017 in
-[old-dutykh.github.io](https://github.com/dutykh/old-dutykh.github.io).
+[old-dutykh.github.io](https://github.com/dutykh/old-dutykh.github.io), with its theme
+[lanyon](https://github.com/dutykh/lanyon), my copy of the Jekyll theme of the same name by Mark Otto. The old
+address of the website, [dutykh.github.io](https://github.com/dutykh/dutykh.github.io), sends its visitors to the
+new one.
 
 ORCID [0000-0001-5247-2788](https://orcid.org/0000-0001-5247-2788),
 [Google Scholar](https://scholar.google.com/citations?user=cvOVca4AAAAJ),
